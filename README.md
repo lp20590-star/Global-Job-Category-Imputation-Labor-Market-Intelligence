@@ -1,6 +1,20 @@
 # Job Category Chatbot
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lp20590-star/Global-Job-Category-Imputation-Labor-Market-Intelligence/blob/main/unknown_jobs.ipynb)
+1. [Read the project README](README.md#problem)
+2. [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lp20590-star/Global-Job-Category-Imputation-Labor-Market-Intelligence/blob/main/unknown_jobs.ipynb) · [View the notebook on GitHub](unknown_jobs.ipynb)
+
+<details>
+<summary>Other repository files</summary>
+
+- [.devcontainer/](.devcontainer/)
+- [app.py](app.py)
+- [completed_results.csv](completed_results.csv)
+- [dfall_clean.csv](dfall_clean.csv)
+- [project_counts.json](project_counts.json)
+- [requirements.txt](requirements.txt)
+- [sample_rows__3__629d0f3b.csv](sample_rows__3__629d0f3b.csv)
+
+</details>
 
 ## Problem
 
