@@ -32,14 +32,14 @@ A job seeker filtering for engineering can miss a relevant posting when its cate
 
 **How Gemini contributes.** The full classifier sent job titles and countries to Gemini and saved each returned sector in a new `ai_type` column. Q2 uses the resulting counts to compare AI labels with existing tags and count suggestions for postings with missing tags. Q3 adds suggestions to the original sector counts to recommend where a person should review them first. The notebook also demonstrates both uses with one UK title, `Teaching Assistant`. Q2 displays its `ai_type`. Q3 checks whether that label adds one posting to teaching and education. [Full classifier](app.py) · [Recorded Gemini example](https://github.com/lp20590-star/Global-Job-Category-Imputation-Labor-Market-Intelligence/blob/a0b8be558dab319dcd299b067ad72a16af3b58dc/unknown_jobs.ipynb)
 
-`JobChatbot` stores the computed answers in `__init__`. The last cell calls its `ask` method to answer the question you type.
+`JobChatbot` stores the computed answers in `__init__`. The last code cell calls its `ask` method to answer the question you type.
 
 ## How to run it
 
 1. Click **Open in Colab** above. Leave `RUN_LIVE = False` in section 1 and choose **Runtime → Run all**.
 2. The first code cell uses the `requests` package to download `project_counts.json` from this public repository. It contains original country counts and totals from the completed Gemini run. No file upload or personal key is needed for this mode. [Notebook input](project_counts.json) · [Completed Gemini totals](completed_results.csv)
 3. To chat, change the quoted `question` in the **last code cell** and press **Shift + Enter**. Try “How often did Gemini agree?”, “Which sectors did Gemini suggest?” or “Where should we run the pilot?”
-4. For **live Gemini**, give the notebook access to `GOOGLE_API_KEY` in Colab **Secrets**, set `RUN_LIVE = True` and run all again. Gemini classifies the UK example and answers the chat question using the calculated results. For each new question, rerun only the last cell. The eight-country analysis uses the completed run in both modes.
+4. For **live Gemini**, give the notebook access to `GOOGLE_API_KEY` in Colab **Secrets**, set `RUN_LIVE = True` and run all again. Gemini classifies the UK example and answers the chat question using the calculated results. For each new question, rerun only the last code cell. The eight-country analysis uses the completed run in both modes.
 
 **Optional Streamlit app.** Open **Ask the data** and enter “Which country has the most missing categories?” The live app starts each session with the original postings. Classifying batches updates that session’s results. [Open the Streamlit chatbot](https://global-job-category-imputation-labor-market-intelligence-gcul5.streamlit.app/)
 
