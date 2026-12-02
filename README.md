@@ -70,6 +70,19 @@ UK one-title scenario: teaching & education 103 → 104.
 
 Of 2,121 postings with an existing tag, 28 fell outside the sector mapping and two had uncertain AI labels. That leaves 2,091 comparisons. Agreement measures consistency with the original tags. Sector gains count existing postings whose tags were repaired. The UK teaching count goes from 103 to 104 in the one-title example and reaches 105 in the full run.
 
+## Data
+
+The dataset contains 4,000 Adzuna job postings, with 500 each from France, Germany, Italy, the Netherlands, Spain, Switzerland, the United Kingdom, and the United States. Each row represents one posting. The project uses its country, original category tag, and job title. [Download the postings](dfall_clean.csv)
+
+The notebook reads saved counts from the full analysis so you can run all cells without asking Gemini to classify 4,000 titles again. [Notebook input](project_counts.json) · [Gemini results as a CSV](completed_results.csv)
+
+## Built with
+
+- **Python and pandas** in Google Colab calculate missing-category rates, compare sector counts, and display the answers.
+- **Requests** downloads the notebook’s input from this GitHub repository.
+- **Google Gemini API**, through the `google-genai` package, labels job titles by sector and answers questions in live mode.
+- **Streamlit** runs the web version of the chatbot. [Open the app](https://global-job-category-imputation-labor-market-intelligence-gcul5.streamlit.app/)
+
 ## AI Use Disclosure
 
 I used ChatGPT/Codex to generate the Python code and help write this README. I asked it to simplify the coding as much as possible, use the course cheat sheets, and speed up the default run and keep the chatbot working. I directed those revisions and reviewed every line to make sure I understood what it does. AI wrote the Python implementation and its revisions. Gemini assigned sectors to job titles and answers questions in live mode. It took many hours to make sure ChatGPT created the Python to my liking and making sure it only used formulas I understood.
